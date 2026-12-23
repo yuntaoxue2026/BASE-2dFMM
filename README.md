@@ -1,38 +1,30 @@
 # BASE: adaptive smoothing for 2D functional mixed-effects models
 
-Code, data and archived results for the paper **Structure-Adaptive Smoothing
+Code, data and archived results for my paper **Structure-Adaptive Smoothing
 in a Structural Eigenbasis for Two-Dimensional Functional Mixed-Effects
-Models** (Yuntao Xue, The Chinese University of Hong Kong).
+Models**. Preprint: <https://doi.org/10.21203/rs.3.rs-12161663/v1>
 
-Preprint: <https://doi.org/10.21203/rs.3.rs-12161663/v1>
+## The problem
 
-**The problem.** Each subject has a functional response measured on a
-day x time grid (for example, 7 days of 48 half-hour activity bins), and we
-want to estimate how a scalar covariate shifts that whole 2D surface.
+Each subject has a functional response measured on a day x time grid (for
+example, 7 days of 48 half-hour activity bins), and I want to estimate how a
+scalar covariate shifts that whole 2D surface.
 
-**The idea (BASE).**
+## The idea
 
-1. Split the day direction into the average day and day contrasts.
+1. Split the day direction into the average day and the day contrasts.
 2. Rotate the contrast block into the eigenbasis of the residual marginal
    covariance (the structural eigenbasis).
 3. Within each block, stack temporal smoothers using a plug-in SURE criterion.
    Blocks are orthogonal, so the squared error decomposes across blocks and
-   each block can choose its own smoothness.
+   each block chooses its own smoothness.
 
-## Key results
+## What I find
 
-### 1. Lower error than a GCV smoother
-
-Simulation with 80 training subjects, 10 days, 48 time bins and 100 paired
-replicates per truth structure, compared with Cao's GCV fixed-effect smoother
-(`fbps`, refund 0.1-40, pinned author code).
-
-![Paired ISE comparison](results/figures/paired_ise.png)
-
-*Left:* integrated squared error (ISE) of each replicate on a log scale; lower
-is better. *Right:* mean paired difference BASE minus GCV with 95% intervals;
-points left of zero mean BASE is better. BASE wins 76 to 100 of the 100 pairs
-and reduces mean ISE by 22% to 61%.
+**Against the GCV smoother.** 80 training subjects, 10 days, 48 time bins,
+100 paired replicates per truth, compared with Cao's GCV fixed-effect smoother
+(`fbps`, refund 0.1-40, pinned author code). Lower ISE is better; BASE wins
+76 to 100 of the 100 pairs and reduces mean ISE by 22% to 61%.
 
 | Truth | BASE ISE | GCV ISE | Reduction | BASE wins |
 | --- | ---: | ---: | ---: | ---: |
@@ -42,45 +34,23 @@ and reduces mean ISE by 22% to 61%.
 | Low rank | 0.0590 | 0.0761 | 22.4% | 83/100 |
 | Localized full | 0.0624 | 0.0805 | 22.5% | 76/100 |
 
-### 2. What the fitted surfaces look like
+![Paired ISE comparison](results/figures/paired_ise.png)
 
-Replicate 0 of three fixed truth structures (chosen before looking at
-results): true surface, BASE fit, GCV fit, and signed error maps.
-
-![Surface examples](results/figures/surface_examples.png)
-
-For time-only and additive surfaces, BASE's error maps are closer to zero
-(ISE 0.0092 vs 0.0348 and 0.0978 vs 0.1848). On the localized full surface,
-GCV is marginally better on this particular replicate (0.0468 vs 0.0476),
-although BASE wins 76% of the 100 paired replicates overall.
-
-### 3. Where the gains come from
-
-Ablation on 200 paired replicates per scenario. Negative values mean BASE has
-lower ISE.
+**Ablation** (200 paired replicates per scenario). Replacing the learned
+eigenbasis with a fixed Helmert basis helps most on the day-only and low-rank
+truths; it is slightly worse on time-only and nearly ties on the weak-gap
+case. Sharing one weight vector across contrast blocks wins on four truths
+but loses all 200 time-only pairs. Both the learned basis and block-specific
+weights contribute.
 
 ![Ablation](results/figures/ablation.png)
 
-*Left:* BASE against a fixed Helmert basis with the same stacking rule. The
-learned eigenbasis gives the largest gains for day-only and low-rank surfaces,
-is slightly worse for time-only, and nearly ties on the weak-gap controlled
-case. *Right:* BASE against one weight vector shared by all contrast blocks.
-Block-specific weights win for four truths but lose for time-only, where
-sharing is better. Both ingredients, the learned basis and block-specific
-flexibility, contribute.
-
-### 4. NHANES illustration
-
-Wearable activity data from NHANES 2011-2014: 3,088 subjects in the main
-definition (4,525 in a relaxed sensitivity definition), 7 days x 48 bins per
-subject. The score is the gap between the fitted training surface and the raw
-holdout slope, across 3 repeats x 2 PSU folds x 4 targets x weighted and
-unweighted (96 paired folds).
-
-- BASE has lower holdout discrepancy than GCV in 5 or 6 of 6 folds in every
-  one of the 16 cells.
-- Fixed-effect stage time is about 17-28 ms for BASE versus 286-319 ms for
-  GCV; the common regression step (3-7.5 ms) is timed separately.
+**NHANES 2011-2014 illustration.** 3,088 subjects in the main definition
+(4,525 in a relaxed sensitivity definition), 7 days x 48 bins, 96 paired
+folds. BASE has lower holdout discrepancy than GCV in 5 or 6 of 6 folds in
+every one of the 16 weighted/target cells. Its fixed-effect stage takes about
+17-28 ms versus 286-319 ms for GCV; the common regression step (3-7.5 ms) is
+timed separately.
 
 ## Reproduce
 
@@ -96,12 +66,19 @@ python3 scripts/verify_figures.py
 python3 -m pytest -q
 ```
 
-All tables and figures are regenerated by the scripts in `scripts/`; R is only
-needed to refit the GCV comparator. See
-[docs/reproducibility.md](docs/reproducibility.md) for the full command
+Simulation studies, tables and figures are regenerated by the scripts in
+`scripts/`; R (with refund 0.1-40) is only needed to refit the GCV comparator.
+See [docs/reproducibility.md](docs/reproducibility.md) for the full command
 sequence, seeds and tolerances, and
 [docs/claim_traceability.csv](docs/claim_traceability.csv) for the mapping
 from paper claims to code and outputs.
+
+## Data
+
+The NHANES comparison runs from the archived arrays in `data/derived/` (about
+10 MB). Raw NHANES files and the minute-level CSV mirror are not
+redistributed; rebuilding the arrays requires `NHANES_SOURCE_ROOT` (see
+[docs/data_provenance.md](docs/data_provenance.md) and `data/README.md`).
 
 ## Repository layout
 
@@ -115,14 +92,6 @@ results/         archived tables, figures, fold outputs, validation reports
 docs/            reproducibility guide, data provenance, claim map
 tests/           pytest suite (26 tests)
 ```
-
-## Data
-
-The NHANES comparison runs from the archived arrays in `data/derived/`
-(about 10 MB). Raw NHANES files and the minute-level CSV mirror are not
-redistributed; rebuilding the arrays requires `NHANES_SOURCE_ROOT` and is
-documented in [docs/data_provenance.md](docs/data_provenance.md) and
-[data/README.md](data/README.md).
 
 ## Citation and license
 
