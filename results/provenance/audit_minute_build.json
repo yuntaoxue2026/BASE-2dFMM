@@ -1,0 +1,39 @@
+{
+  "runs": [
+    {
+      "cycle": "G",
+      "files_total": 6917,
+      "files_processed": 6917,
+      "rows_read": 78126794,
+      "rows_skipped_noncohort": 22525455,
+      "rows_written": 55601339,
+      "rows_orphan_day": 0,
+      "rows_noninteger_offset": 0,
+      "days_checked": 43527,
+      "days_count_mismatch": 0,
+      "days_grid_broken_cells": 0,
+      "mismatch_examples": [],
+      "output": "data/processed/minute_G.parquet",
+      "output_bytes": 141587698,
+      "elapsed_min": 1.62
+    },
+    {
+      "cycle": "H",
+      "files_total": 7776,
+      "files_processed": 7776,
+      "rows_read": 88223458,
+      "rows_skipped_noncohort": 29892866,
+      "rows_written": 58330592,
+      "rows_orphan_day": 0,
+      "rows_noninteger_offset": 0,
+      "days_checked": 45612,
+      "days_count_mismatch": 0,
+      "days_grid_broken_cells": 0,
+      "mismatch_examples": [],
+      "output": "data/processed/minute_H.parquet",
+      "output_bytes": 137268604,
+      "elapsed_min": 1.96
+    }
+  ],
+  "note": "只写 in_cohort=True 的参与者；非队列行仅做统计不上盘。"
+}

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "base2dfmm"
+version = "1.0.0"
+description = "BASE: block-wise adaptive smoothing in a structural eigenbasis for two-dimensional functional mixed-effects models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Yuntao Xue", email = "yuntao325@outlook.com" }]
+keywords = ["functional mixed models", "structural adaptation", "sandwich covariance", "stacking", "risk estimation"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: R",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+nhanes = ["pyarrow>=15", "pyreadstat>=1.2"]
+figures = ["pymupdf>=1.24"]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: regeneration checks that run a subset of the simulations",
+]

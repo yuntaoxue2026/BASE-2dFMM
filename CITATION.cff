@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying preprint."
+title: "BASE: block-wise adaptive smoothing in a structural eigenbasis for two-dimensional functional mixed-effects models"
+type: software
+authors:
+  - family-names: Xue
+    given-names: Yuntao
+    email: "yuntao325@outlook.com"
+    affiliation: "Faculty of Science, The Chinese University of Hong Kong, Hong Kong, China"
+version: 1.0.0
+date-released: "2026-12-23"
+license: MIT
+keywords:
+  - functional mixed models
+  - structural adaptation
+  - sandwich covariance
+  - stacking
+  - risk estimation
+references:
+  - type: article
+    title: "Structure-Adaptive Smoothing in a Structural Eigenbasis for Two-Dimensional Functional Mixed-Effects Models"
+    authors:
+      - family-names: Xue
+        given-names: Yuntao
+    year: 2026
+    doi: "10.21203/rs.3.rs-12161663/v1"
+    url: "https://doi.org/10.21203/rs.3.rs-12161663/v1"

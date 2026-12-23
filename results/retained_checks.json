@@ -1,0 +1,65 @@
+{
+  "regenerated_base_checks": [
+    {
+      "truth": "t_only",
+      "rep": 0,
+      "seed": 20261217,
+      "base_ise_error": 3.122502256758253e-17
+    },
+    {
+      "truth": "t_only",
+      "rep": 79,
+      "seed": 20268880,
+      "base_ise_error": 6.938893903907228e-17
+    },
+    {
+      "truth": "s_only",
+      "rep": 0,
+      "seed": 20361220,
+      "base_ise_error": 2.7755575615628914e-16
+    },
+    {
+      "truth": "s_only",
+      "rep": 79,
+      "seed": 20368883,
+      "base_ise_error": 4.77048955893622e-16
+    },
+    {
+      "truth": "additive",
+      "rep": 0,
+      "seed": 20461223,
+      "base_ise_error": 3.0531133177191805e-16
+    },
+    {
+      "truth": "additive",
+      "rep": 79,
+      "seed": 20468886,
+      "base_ise_error": 3.7296554733501353e-16
+    },
+    {
+      "truth": "low_rank",
+      "rep": 0,
+      "seed": 20561226,
+      "base_ise_error": 2.3245294578089215e-15
+    },
+    {
+      "truth": "low_rank",
+      "rep": 79,
+      "seed": 20568889,
+      "base_ise_error": 3.677613769070831e-15
+    },
+    {
+      "truth": "full_2d",
+      "rep": 0,
+      "seed": 20661229,
+      "base_ise_error": 4.163336342344337e-17
+    },
+    {
+      "truth": "full_2d",
+      "rep": 79,
+      "seed": 20668892,
+      "base_ise_error": 6.938893903907228e-17
+    }
+  ],
+  "contrast_shared_rotation_error": 2.26554885962571e-15
+}

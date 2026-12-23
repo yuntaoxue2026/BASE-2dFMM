@@ -1,0 +1,59 @@
+{
+  "person": {
+    "rows": 11977,
+    "old_rows": 11977,
+    "mismatched_fields": []
+  },
+  "paxday_daily": {
+    "rows": 130186,
+    "old_rows": 130186,
+    "mismatched_fields": []
+  },
+  "minute_G": {
+    "rows": 55601339,
+    "old_rows": 55601339,
+    "all_fields_equal": true
+  },
+  "minute_H": {
+    "rows": 58330592,
+    "old_rows": 58330592,
+    "all_fields_equal": true
+  },
+  "analysis_main": {
+    "Y": true,
+    "counts": true,
+    "seqn": true,
+    "cycle": true,
+    "age": true,
+    "sex": true,
+    "bmi": true,
+    "edu": true,
+    "pir": true,
+    "srh_hours": true,
+    "phq9": true,
+    "phq9_n_missing_items": true,
+    "wt_mec_4yr": true,
+    "strata": true,
+    "psu": true,
+    "weekday": true
+  },
+  "_sens": {
+    "Y": true,
+    "counts": true,
+    "seqn": true,
+    "cycle": true,
+    "age": true,
+    "sex": true,
+    "bmi": true,
+    "edu": true,
+    "pir": true,
+    "srh_hours": true,
+    "phq9": true,
+    "phq9_n_missing_items": true,
+    "wt_mec_4yr": true,
+    "strata": true,
+    "psu": true,
+    "weekday": true
+  },
+  "qualification": "Minute source is CDC-derived third-party CSV mirror, not complete CDC raw XPT reconstruction. Official header-range comparisons are limited checks."
+}

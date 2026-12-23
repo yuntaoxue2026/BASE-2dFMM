@@ -1,0 +1,50 @@
+{
+  "processed_dir": "data/processed",
+  "raw_dpq_source": "NHANES_SOURCE_ROOT/data/raw/nhanes",
+  "source_files": [
+    "data/processed/person.parquet",
+    "data/processed/paxday_daily.parquet",
+    "data/processed/minute_G.parquet",
+    "data/processed/minute_H.parquet",
+    "data/raw/nhanes/DPQ_G.xpt",
+    "data/raw/nhanes/DPQ_H.xpt"
+  ],
+  "valid_wear_states": [
+    1,
+    2
+  ],
+  "days": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "bins_per_day": 48,
+  "bin_minutes": 30,
+  "min_valid_minutes_per_bin": 20,
+  "min_daily_wake_minutes": 600,
+  "response": "mean over valid minutes of log1p(MIMS) per 30-min bin",
+  "cohort_in_cohort": 10039,
+  "eligible_before_minute_completeness": 6008,
+  "complete_7x48": 3088,
+  "by_cycle": {
+    "H": 1569,
+    "G": 1519
+  },
+  "Y_mean": 1.6536494493484497,
+  "Y_sd": 1.1177570819854736,
+  "Y_min": 0.0,
+  "Y_max": 5.159582138061523,
+  "phq9_mean": 3.0440414507772022,
+  "phq9_sd": 4.192640534245556,
+  "age_mean": 48.72700777202073,
+  "age_sd": 18.186921933918743,
+  "bmi_mean": 28.819168090820312,
+  "sex_counts": {
+    "2": 1679,
+    "1": 1409
+  }
+}

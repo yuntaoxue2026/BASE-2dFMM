@@ -1,0 +1,36 @@
+{
+  "paired_replicates": 500,
+  "surface_selection": "replicate 0, fixed before exporting surfaces",
+  "surface_examples": [
+    {
+      "truth": "t_only",
+      "rep": 0,
+      "seed": 20261217,
+      "base_ise": 0.009236138472320939,
+      "cao_ise": 0.03476304720733399,
+      "max_base_match_error": 3.8163916471489756e-17,
+      "max_cao_match_error": 1.3877787807814457e-17
+    },
+    {
+      "truth": "additive",
+      "rep": 0,
+      "seed": 20461223,
+      "base_ise": 0.09775441152369678,
+      "cao_ise": 0.18477535167462972,
+      "max_base_match_error": 1.3877787807814457e-17,
+      "max_cao_match_error": 2.7755575615628914e-16
+    },
+    {
+      "truth": "full_2d",
+      "rep": 0,
+      "seed": 20661229,
+      "base_ise": 0.04758621726274779,
+      "cao_ise": 0.04682438225921461,
+      "max_base_match_error": 1.3877787807814457e-17,
+      "max_cao_match_error": 1.3877787807814457e-17
+    }
+  ],
+  "coefficient_colors": "shared within each row across truth and both methods",
+  "signed_error_colors": "shared within each row across both methods",
+  "all_matches_passed": true
+}

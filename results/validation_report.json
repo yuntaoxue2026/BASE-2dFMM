@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scope": "saved-output validation; not a fresh full experiment or raw-input reconstruction",
+  "counts": {
+    "ablation": 4800,
+    "cao": 500,
+    "shared": 1000,
+    "nhanes": 96
+  },
+  "official_full_minute_XPT_reconstructed": false,
+  "mirror_chain_reconstructed": true,
+  "retired_inference_experiments_required": false
+}

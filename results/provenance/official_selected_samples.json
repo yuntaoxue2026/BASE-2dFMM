@@ -1,0 +1,82 @@
+[
+  {
+    "cycle": "G",
+    "seqn": 65450,
+    "start": 2743585152,
+    "end": 2743611775,
+    "returncode": 0,
+    "transfer": "cached range segment",
+    "stderr": "",
+    "max_abs_difference": {
+      "SEQN": 0.0,
+      "PAXDAYM": 0.0,
+      "PAXDAYWM": 0.0,
+      "PAXSSNMP": 0.0,
+      "PAXTSM": 0.0,
+      "PAXMTSM": 0.0,
+      "PAXPREDM": 0.0,
+      "PAXTRANM": 0.0,
+      "PAXQFM": 0.0
+    }
+  },
+  {
+    "cycle": "G",
+    "seqn": 68710,
+    "start": 5495679120,
+    "end": 5495705743,
+    "returncode": 0,
+    "transfer": "cached range segment",
+    "stderr": "",
+    "max_abs_difference": {
+      "SEQN": 0.0,
+      "PAXDAYM": 0.0,
+      "PAXDAYWM": 0.0,
+      "PAXSSNMP": 0.0,
+      "PAXTSM": 0.0,
+      "PAXMTSM": 0.0,
+      "PAXPREDM": 0.0,
+      "PAXTRANM": 0.0,
+      "PAXQFM": 0.0
+    }
+  },
+  {
+    "cycle": "H",
+    "seqn": 76973,
+    "start": 3089470374,
+    "end": 3089497509,
+    "returncode": 0,
+    "transfer": "http=206 bytes=27136",
+    "stderr": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\n  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n 60 27136   60 16384    0     0  11447      0  0:00:02  0:00:01  0:00:01 11441\n100 27136  100 27136    0     0  15698      0  0:00:01  0:00:01 --:--:-- 15694\n",
+    "max_abs_difference": {
+      "SEQN": 0.0,
+      "PAXDAYM": 0.0,
+      "PAXDAYWM": 0.0,
+      "PAXSSNMP": 0.0,
+      "PAXTSM": 0.0,
+      "PAXMTSM": 0.0,
+      "PAXPREDM": 0.0,
+      "PAXTRANM": 0.0,
+      "PAXQFM": 0.0
+    }
+  },
+  {
+    "cycle": "H",
+    "seqn": 80303,
+    "start": 6169412204,
+    "end": 6169439339,
+    "returncode": 0,
+    "transfer": "http=206 bytes=27136",
+    "stderr": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\n  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\n100 27136  100 27136    0     0   9160      0  0:00:02  0:00:02 --:--:--  9158\n100 27136  100 27136    0     0   9159      0  0:00:02  0:00:02 --:--:--  9158\n",
+    "max_abs_difference": {
+      "SEQN": 0.0,
+      "PAXDAYM": 0.0,
+      "PAXDAYWM": 0.0,
+      "PAXSSNMP": 0.0,
+      "PAXTSM": 0.0,
+      "PAXMTSM": 0.0,
+      "PAXPREDM": 0.0,
+      "PAXTRANM": 0.0,
+      "PAXQFM": 0.0
+    }
+  }
+]

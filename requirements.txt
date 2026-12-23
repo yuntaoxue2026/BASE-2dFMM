@@ -1,0 +1,9 @@
+# Python environment used for the reported results (Python 3.13.2).
+# Newer versions should also work; see docs/reproducibility.md.
+numpy==2.2.4
+scipy==1.17.1
+pandas==3.0.3
+matplotlib==3.10.9
+pyarrow==26.0.1
+pyreadstat==1.3.8
+pymupdf>=1.24

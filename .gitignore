@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Local R library and fetched third-party comparator source
+Rlib/
+vendor/2DFMM.R
+
+# Large upstream data, intermediate tables and generated simulation inputs
+data/processed/
+data/raw/
+results/cao/inputs/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/

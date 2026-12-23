@@ -1,0 +1,38 @@
+[
+  {
+    "cycle": "G",
+    "subject": 62161,
+    "records_compared": 8000,
+    "max_abs_difference": {
+      "SEQN": 0.0,
+      "PAXDAYM": 0.0,
+      "PAXDAYWM": 0.0,
+      "PAXSSNMP": 0.0,
+      "PAXTSM": 0.0,
+      "PAXMTSM": 0.0,
+      "PAXPREDM": 0.0,
+      "PAXTRANM": 0.0,
+      "PAXQFM": 0.0
+    },
+    "official_file_bytes": 8125196000,
+    "range_bytes": 1048576
+  },
+  {
+    "cycle": "H",
+    "subject": 73557,
+    "records_compared": 8000,
+    "max_abs_difference": {
+      "SEQN": 0.0,
+      "PAXDAYM": 0.0,
+      "PAXDAYWM": 0.0,
+      "PAXSSNMP": 0.0,
+      "PAXTSM": 0.0,
+      "PAXMTSM": 0.0,
+      "PAXPREDM": 0.0,
+      "PAXTRANM": 0.0,
+      "PAXQFM": 0.0
+    },
+    "official_file_bytes": 9351691760,
+    "range_bytes": 1048576
+  }
+]

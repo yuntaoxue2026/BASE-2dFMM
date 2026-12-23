@@ -1,0 +1,45 @@
+{
+  "cycles": [
+    {
+      "cycle": "G",
+      "years": "2011-2012",
+      "n_demo": 9756,
+      "n_adult18": 5864,
+      "n_adult_pam": 4925,
+      "n_adult_pam_srh": 4916,
+      "n_adult_pam_srh_bmi": 4852,
+      "n_srh_capped": 29,
+      "srh_mean_h": 6.858,
+      "srh_sd_h": 1.424,
+      "pam_hand_non_dominant": 4872,
+      "n_strata": 14,
+      "n_psu": 3
+    },
+    {
+      "cycle": "H",
+      "years": "2013-2014",
+      "n_demo": 10175,
+      "n_adult18": 6113,
+      "n_adult_pam": 5129,
+      "n_adult_pam_srh": 5123,
+      "n_adult_pam_srh_bmi": 5075,
+      "n_srh_capped": 28,
+      "srh_mean_h": 6.923,
+      "srh_sd_h": 1.43,
+      "pam_hand_non_dominant": 5073,
+      "n_strata": 15,
+      "n_psu": 2
+    }
+  ],
+  "total_person_rows": 11977,
+  "cohort_total": 10039,
+  "cohort_by_cycle": {
+    "H": 5123,
+    "G": 4916
+  },
+  "cohort_age_mean": 47.51,
+  "cohort_pct_female": 52.08,
+  "cohort_bmi_missing": 112,
+  "cohort_srh_capped": 57,
+  "note": "person.parquet 含全部成人+PAM 者；建模只用 in_cohort=True"
+}

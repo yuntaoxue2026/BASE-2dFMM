@@ -1,0 +1,84 @@
+{
+  "source": "PAXDAY_G/H.xpt (官方)",
+  "checks": [
+    {
+      "cycle": "G",
+      "years": "2011-2012",
+      "rows_person_days": 61168,
+      "persons": 6917,
+      "days_per_person": {
+        "1": 10,
+        "2": 23,
+        "3": 29,
+        "4": 37,
+        "5": 48,
+        "6": 37,
+        "7": 57,
+        "8": 68,
+        "9": 6608
+      },
+      "total_min_eq_1440_pct": 77.4,
+      "total_min_median": 1440.0,
+      "total_min_min": 4,
+      "valid_le_total_pct": 100.0,
+      "state_sum_eq_valid_pct": 100.0,
+      "state_sum_eq_total_pct": 87.657,
+      "persons_days_start_at_1_and_contiguous": 6917,
+      "start_min_distribution": {
+        "0": 54251,
+        "750": 3351,
+        "857": 2,
+        "990": 284,
+        "1050": 2190,
+        "1290": 1055
+      },
+      "pairs_checked": 54251,
+      "sample_continuity_ok": 54251,
+      "sample_continuity_fail": 0,
+      "clock_continuity_ok": 54251,
+      "clock_continuity_fail": 0,
+      "sample_continuity_ok_pct": 100.0,
+      "clock_continuity_ok_pct": 100.0
+    },
+    {
+      "cycle": "H",
+      "years": "2013-2014",
+      "rows_person_days": 69018,
+      "persons": 7776,
+      "days_per_person": {
+        "1": 7,
+        "2": 37,
+        "3": 30,
+        "4": 31,
+        "5": 30,
+        "6": 31,
+        "7": 30,
+        "8": 43,
+        "9": 7537
+      },
+      "total_min_eq_1440_pct": 77.48,
+      "total_min_median": 1440.0,
+      "total_min_min": 10,
+      "valid_le_total_pct": 100.0,
+      "state_sum_eq_valid_pct": 100.0,
+      "state_sum_eq_total_pct": 86.724,
+      "persons_days_start_at_1_and_contiguous": 7776,
+      "start_min_distribution": {
+        "0": 61242,
+        "750": 3505,
+        "990": 356,
+        "1050": 2523,
+        "1112": 2,
+        "1290": 1315
+      },
+      "pairs_checked": 61242,
+      "sample_continuity_ok": 61242,
+      "sample_continuity_fail": 0,
+      "clock_continuity_ok": 61242,
+      "clock_continuity_fail": 0,
+      "sample_continuity_ok_pct": 100.0,
+      "clock_continuity_ok_pct": 100.0
+    }
+  ],
+  "note": "clock_continuity 若接近 100%，说明 PAXMSTD 确为当天首采样点的钟点，clock_minute = start_min + (PAXSSNMP - start_sample)/4800 可用。"
+}

@@ -1,0 +1,12 @@
+{
+  "selection": "replicate 0 for three preselected truth structures; not selected by method performance",
+  "truths": [
+    "t_only",
+    "additive",
+    "full_2d"
+  ],
+  "n_total": 100,
+  "n_train": 80,
+  "S": 10,
+  "T": 48
+}

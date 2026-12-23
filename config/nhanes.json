@@ -1,0 +1,24 @@
+{
+  "repeats": 3,
+  "folds": 2,
+  "seed_base": 20261220,
+  "targets": ["PHQ9", "age", "BMI", "sex"],
+  "target_columns": ["phq9", "age", "bmi", "sex"],
+  "datasets": [
+    {"tag": "", "name": "main", "states": [1, 2], "min_valid_minutes": 20},
+    {"tag": "_sens", "name": "sens", "states": [1, 2, 4], "min_valid_minutes": 10}
+  ],
+  "array": {
+    "days": [2, 3, 4, 5, 6, 7, 8],
+    "bins_per_day": 48,
+    "bin_minutes": 30,
+    "min_daily_wake_minutes": 600,
+    "min_valid_minutes_main": 20,
+    "min_valid_minutes_sens": 10
+  },
+  "primary_score": "mean squared training surface minus raw holdout slope",
+  "target_scaling": "training means and standard deviations",
+  "weighted_basis": true,
+  "r_knots_simulation": [12, 7],
+  "r_knots_nhanes": "min(round(T/4), 35) by min(round(n_train/1.5), 35)"
+}

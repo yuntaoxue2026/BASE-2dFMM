@@ -1,0 +1,32 @@
+[
+  {
+    "file": "Figure_1_paired_ise.png",
+    "source": "results/figures/paired_ise.pdf",
+    "pixels": [
+      4320,
+      2310
+    ],
+    "dpi": 600,
+    "bytes": 470650
+  },
+  {
+    "file": "Figure_2_surface_examples.png",
+    "source": "results/figures/surface_examples.pdf",
+    "pixels": [
+      4440,
+      3300
+    ],
+    "dpi": 600,
+    "bytes": 424498
+  },
+  {
+    "file": "Figure_3_ablation.png",
+    "source": "results/figures/ablation.pdf",
+    "pixels": [
+      6000,
+      2280
+    ],
+    "dpi": 600,
+    "bytes": 233743
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "replicates_per_truth": 100,
+  "surface_truths": ["t_only", "additive", "full_2d"],
+  "surface_rep": 0,
+  "selection": "fixed truth/replicate index; not outcome-based",
+  "surface_seeds": [20261217, 20461223, 20661229],
+  "n_total": 100,
+  "n_train": 80,
+  "S": 10,
+  "T": 48,
+  "matplotlib_jitter_seed": 4871,
+  "coefficient_color_limits": "symmetric and shared within each row",
+  "error_color_limits": "symmetric and shared within each row",
+  "png_dpi": 180,
+  "journal_png_dpi": 600
+}
